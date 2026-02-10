@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💗</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Bubblegum+Sans&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Landing Screen -->
+    <div id="landing-screen" class="screen active">
+        <div class="hearts-background"></div>
+        <div class="content-wrapper">
+            <p class="confession-text">Since I wouldn't be able to be with you on Valentine's Day,<br>here's a little
+                reminder that...</p>
+            <h1 class="main-question">I Love You 💗</h1>
+            <p class="sub-question">Will you be my Valentine?</p>
+            <div class="button-container">
+                <button id="yes-btn" class="btn yes-btn">YES</button>
+                <button id="no-btn" class="btn no-btn">NO (Click here for a surprise!)</button>
+            </div>
+            <div id="tease-message" class="tease-message"></div>
+        </div>
+    </div>
+
+    <!-- YES Reveal Screen -->
+    <div id="reveal-screen" class="screen">
+        <div class="confetti-container"></div>
+        <div class="flower-confetti-container"></div>
+        <div class="reveal-content">
+            <div class="heart-burst">
+                <div class="big-heart">❤️</div>
+            </div>
+            <h2 class="reveal-message fade-in-1">I knew you'd say yes... ❤️</h2>
+            <p class="reveal-subtitle fade-in-2">You've made me the happiest person!</p>
+            <button id="continue-btn" class="btn continue-btn fade-in-3">Continue to Your Surprise</button>
+        </div>
+    </div>
+
+    <!-- Main Content Screen -->
+    <div id="main-content" class="screen">
+        <nav class="nav-menu">
+            <a href="#secret" class="nav-link">Letter</a>
+            <a href="#reasons" class="nav-link">Reasons</a>
+            <a href="#games" class="nav-link">Games</a>
+            <a href="#timeline" class="nav-link">Our Story</a>
+            <a href="#gallery" class="nav-link">Memories</a>
+        </nav>
+
+        <!-- Section 1: Secret Letter (MOVED TO FIRST) -->
+        <section id="secret" class="content-section">
+            <h2 class="section-title">A Letter Just For You</h2>
+            <div class="secret-container">
+                <div id="secret-note" class="secret-note revealed">
+                    <div class="secret-content">
+                        <h3>প্রিয় অলকানন্দা,
+                        </h3>
+                        <p>ভালোবাসা দিবসে তোমাকে একটু ছুঁয়ে দেখার সুবিধা ও সামর্থ্য দুটোই খুইয়েছি বলে এই ছোট্ট
+                            উপহারটুকু গ্রহণ করো আমার, নইলে কষ্টের আর সীমা থাকবে না। তোমাকে নিয়ে নদীর পাড়ে ঘর হয়তো
+                            বাঁধতে পারবো না, কিন্তু নদীর ওপার থেকে ১০১টা নীলপদ্ম জোগাড় করতে মনে হয় খুব বেশি বেগ পেতে
+                            হবে না। </p>
+                        <p>
+                            তোমার হয়তো মনে নেই, একটা কবিতায় বলেছিলাম—তোমার শত শাড়ীর আঁচল পেতে কাফনের কাপড় জড়িয়ে
+                            তন্দ্রা যাব আমি। সেই সুযোগটুকু দিও আমায়। তোমার মাটির জানলার কার্নিশে লক্ষ্মীপেঁচা হয়ে আজীবন
+                            থেকে যাবো আমি। মহাজাগতিক যে সৌন্দর্য সৃষ্টিকর্তা তোমার গায়ে মোমের মতো গলিয়ে দিয়েছেন, সেই
+                            মোমের সুতো বানিও আমায়। আমি জ্বলব। হলুদ আলোয় রাতভর দেখব </p>
+                        <p></p>
+                        তোমাকে আমি হাজার পাতার উপন্যাসের সপ্তবর্ণা বানিয়েছি যে, জানো না হয়তো, জানি, জানার কথাও নয়,
+                        জানাইনি তাই। সেই কবে বায়না করে রেখে আসলাম, কিন্তু কারিগর কিছুতেই তোমার খোঁপার কাঁটাটা
+                        বানিয়ে উঠতে পারল না। এরপর সিদ্ধান্ত নিলাম ডালসহ বকুলের তোড়া কেটে এনে তোমার খোপায় গুঁজে
+                        দিই। দেবো হয়তো। তোমার পিঠে নুয়ে পড়া চুলের গভীরে লিখে দিলাম সভ্যতার সৃষ্টিলগ্ন থেকে বয়ে
+                        আসা হরকাবান আর বিরাট জলরাশি। সেখানে আমিও ছিলাম। কিন্তু তোমার রূপালি বর্ণের আলোকচ্ছটা আর
+                        প্রবল ঢেউ এসবে এমন এক অদ্ভুত বিভ্রম শুরু হলো যে সৃষ্টিকর্তা আমায় দেখতে ভুলেই গেলেন।</p>
+                        <p>
+                            আমি তোমার বাড়ির পাশের নদীর লোনাপানি হয়ে যেতে চাই না, খেয়াল রেখো, যেন ভেসে না যাই। নোঙর
+                            করে রেখো, যেন এক ডুবেই জীবন পার করে দিতে জানি।</p>
+                        <p>
+                            এই দেখো, তোমার রূপাশ্চর্যে আশ্চর্য হতে হতে ভালোবাসা জানাতেই ভুলে গেছি। ভালোবাসা নিও আমার,
+                            ভালোবাসা দিও আমায়। </p>
+                        <p>তবে আমার একটাই আর্জি,
+                        <p>ভালো থেকো।</p>
+
+                        <p class="signature">ইতি,
+                            <br>মহাপুরুষ
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Funny Reasons -->
+        <section id="reasons" class="content-section">
+            <h2 class="section-title">Why I Love You</h2>
+            <div class="reasons-carousel">
+                <div class="reason-card">
+                    <div class="reason-icon">😊</div>
+                    <p class="reason-text">Your smile lights up my entire world</p>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button id="prev-reason" class="carousel-btn">←</button>
+                <span id="reason-counter" class="counter">1 / 10</span>
+                <button id="next-reason" class="carousel-btn">→</button>
+            </div>
+        </section>
+
+        <!-- Section 3: Mini Games -->
+        <section id="games" class="content-section">
+            <h2 class="section-title">Let's Play Together</h2>
+
+            <!-- Heart Catching Game -->
+            <div class="game-container">
+                <h3 class="game-title">Catch My Heart</h3>
+                <canvas id="game-canvas" width="600" height="400"></canvas>
+                <div class="game-score">Score: <span id="score">0</span></div>
+                <button id="start-game" class="btn game-btn">Start Game</button>
+            </div>
+
+            <!-- Mario-style Jump Game -->
+            <div class="game-container mario-game">
+                <h3 class="game-title">Jump for Love</h3>
+                <canvas id="mario-canvas" width="600" height="300"></canvas>
+                <div class="game-score">Score: <span id="mario-score">0</span></div>
+                <button id="start-mario" class="btn game-btn">Start Game</button>
+                <p class="game-instruction">Press SPACE to jump!</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Timeline -->
+        <section id="timeline" class="content-section">
+            <h2 class="section-title">Our Love Story</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">💫</div>
+                    <div class="timeline-content">
+                        <h3>First Meeting</h3>
+                        <p class="timeline-date">16 Feb, Thursday, 05:20 PM</p>
+                        <p>The day our eyes met and everything changed</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">💕</div>
+                    <div class="timeline-content">
+                        <h3>First Date</h3>
+                        <p class="timeline-date">17th Feb, Friday (Ghatpar)</p>
+                        <p>An unforgettable evening that felt like magic</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">🌹</div>
+                    <div class="timeline-content">
+                        <h3>Falling Deeper</h3>
+                        <p class="timeline-date">310 ❤️</p>
+                        <p>Every moment with you makes me fall more in love</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">💍</div>
+                    <div class="timeline-content">
+                        <h3>Forever Together</h3>
+                        <p>This is just the beginning of our beautiful journey</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Gallery -->
+        <section id="gallery" class="content-section">
+            <h2 class="section-title">Our Precious Memories</h2>
+            <div class="photo-grid">
+                <div class="photo-item" data-index="0">
+                    <img src="memory1.jpg" alt="Memory 1" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 1</p>
+                </div>
+                <div class="photo-item" data-index="1">
+                    <img src="memory2.jpg" alt="Memory 2" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 2</p>
+                </div>
+                <div class="photo-item" data-index="2">
+                    <img src="memory3.jpg" alt="Memory 3" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 3</p>
+                </div>
+                <div class="photo-item" data-index="3">
+                    <img src="memory4.jpg?v=2" alt="Memory 4" class="gallery-image" loading="eager">
+                    <p>Memory 4</p>
+                </div>
+                <div class="photo-item" data-index="4">
+                    <img src="memory5.jpg" alt="Memory 5" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 5</p>
+                </div>
+                <div class="photo-item" data-index="5">
+                    <img src="memory6.jpg" alt="Memory 6" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 6</p>
+                </div>
+                <div class="photo-item" data-index="6">
+                    <img src="memory7.jpg" alt="Memory 7" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 7</p>
+                </div>
+                <div class="photo-item" data-index="7">
+                    <img src="memory8.jpg" alt="Memory 8" class="gallery-image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="photo-placeholder" style="display:none;">📷</div>
+                    <p>Memory 8</p>
+                </div>
+            </div>
+        </section>
+
+
+    </div>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <div class="lightbox-image">📷</div>
+            <p class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
